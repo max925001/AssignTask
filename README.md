@@ -2,7 +2,7 @@
 
 A clean, responsive, and fully featured **Task Management Dashboard** built with modern React best practices. This project demonstrates proficiency in React fundamentals, Redux Toolkit state management, clean architecture, Tailwind CSS styling, and mobile-first responsive design.
 
-**Live Demo**: [https://your-deployed-link.vercel.app](https://your-deployed-link.vercel.app)
+**Live Demo**: [https://assign-task-ten.vercel.app/](https://assign-task-ten.vercel.app/)
 
 ## Features
 
