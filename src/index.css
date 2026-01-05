@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #FAFAFA;       /* Soft light background */
+  --bg-secondary: #F3F4F6;     /* Card/elevated elements */
+  --text-primary: #1F2937;     /* Main text */
+  --text-secondary: #4B5563;   /* Muted text */
+  --accent-primary: #7C3AED;    /* Vibrant purple for buttons, links, active states */
+  --accent-primary-hover: #6D28D9; /* Darker hover */
+  --accent-success: #10B981;   /* Emerald green for completed */
+  --accent-warning: #F59E0B;    /* Amber for pending */
+  --accent-danger: #EF4444;    /* Red for delete */
+  --border: #D1D5DB;           /* Subtle borders */
+}
+
+.dark {
+  --bg-primary: #111827;       /* Deep dark background */
+  --bg-secondary: #1E293B;     /* Elevated cards */
+  --text-primary: #F9FAFB;     /* Main text */
+  --text-secondary: #9CA3AF;   /* Muted text */
+  --accent-primary: #A78BFA;    /* Lighter purple to pop on dark */
+  --accent-primary-hover: #7C3AED; /* Hover brings it closer to light mode purple */
+  --accent-success: #34D399;   /* Brighter emerald */
+  --accent-warning: #FBBF24;   /* Brighter amber */
+  --accent-danger: #F87171;    /* Lighter red */
+  --border: #374151;           /* Darker borders */
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Example utility classes you can add globally or in components */
+.btn-primary {
+  background-color: var(--accent-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-primary-hover);
+}
+
+.status-completed {
+  background-color: var(--accent-success);
+  color: white;
+}
+
+.status-pending {
+  background-color: var(--accent-warning);
+  color: #1F2937; /* Dark text for contrast */
+}
+
+.border {
+  border-color: var(--border);
+}
