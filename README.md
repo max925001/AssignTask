@@ -1,16 +1,104 @@
-# React + Vite
+# Task Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive, and fully featured **Task Management Dashboard** built with modern React best practices. This project demonstrates proficiency in React fundamentals, Redux Toolkit state management, clean architecture, Tailwind CSS styling, and mobile-first responsive design.
 
-Currently, two official plugins are available:
+**Live Demo**: [https://your-deployed-link.vercel.app](https://your-deployed-link.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **Task CRUD Operations**
+  - Add new tasks with title validation
+  - **Inline editing** – edit task title directly in place (no jumping to top form)
+  - Delete tasks instantly
+  - Toggle status between **Pending** ↔ **Completed**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Advanced Task Viewing**
+  - Filter tasks: **All**, **Completed**, **Pending**
+  - Real-time search by title (debounced, works with filters)
+  - Dynamic serial numbering based on current filtered list
 
-## Expanding the ESLint configuration
+- **UI/UX Enhancements**
+  - Light / Dark theme toggle with instant switching
+  - Long text handling – titles wrap gracefully, no overflow
+  - Fully responsive – works perfectly on mobile, tablet, and desktop
+  - Header with app title and theme toggle
+  - Footer with copyright
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Data Persistence**
+  - Tasks saved automatically in `localStorage`
+  - Data persists across page refreshes
+
+- **Bonus: Comprehensive Testing**
+  - Unit and integration tests using **Jest** + **React Testing Library**
+  - Tests cover components, Redux slices, selectors, and user interactions
+
+## Tech Stack
+
+- **React.js** (Vite for fast development)
+- **Redux Toolkit** – State management with slices and async thunks
+- **Tailwind CSS** – Utility-first styling with custom CSS variables for theming
+- **uuid** – Unique task IDs
+- **localStorage** – Mock database/persistence
+- **Jest + React Testing Library** – Testing
+
+## Project Structure
+
+
+
+src/
+├── components/         # Reusable UI components
+│   ├── common/         # Button, etc.
+│   ├── TaskItem/       # Inline editable task row
+│   ├── TaskForm/       # Add task form
+│   ├── TaskList/       # Task list with filtering
+│   ├── Filters/        # Status filter dropdown
+│   ├── SearchInput/    # Search bar with debounce
+│   ├── Header/         # App header with theme toggle
+│   └── Footer/         # Simple footer
+├── features/           # Redux Toolkit slices
+│   ├── tasks/          # tasksSlice, selectors
+│   ├── filters/        # Filter & search state
+│   └── theme/          # Theme mode
+├── pages/              # Main Dashboard page
+├── store/              # Redux store configuration
+├── utils/              # localStorage helpers
+├── App.jsx             # Root with theme handling
+└── main.jsx            # Entry point
+
+
+
+
+## Setup and Run Instructions
+
+### Prerequisites
+- Node.js (v18 or higher recommended)
+- npm
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/max925001/AssignTask.git
+cd AssignTask
+```
+### 2. Install dependencies
+```bash
+npm install
+```
+### 3. Start the development server
+```bash
+npm run dev
+```
+
+### 4. Run tests
+```bash
+npm test
+```
+
+
+
+
+
+
+
+
+
+
